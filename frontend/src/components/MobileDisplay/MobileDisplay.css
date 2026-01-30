@@ -1,0 +1,49 @@
+.mobile-display {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #fafafa;
+}
+
+.mobile-display h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.mobile-display input {
+  width: 240px;
+  height: 40px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: #e5e7eb;
+  padding: 0 12px;
+  font-size: 16px;
+  
+}
+
+
+.mobile-display-list {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  align-items: stretch;
+}
+
+.mobile-display-list a {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease-in-out;
+}
+
+.mobile-display-list a:hover {
+  transform: scale(1.05);
+}
+
+.text-gray-500 {
+  color: #6b7280;
+  font-size: 1rem;
+  margin-top: 20px;
+}

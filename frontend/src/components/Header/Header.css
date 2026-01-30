@@ -1,0 +1,49 @@
+.Header{
+    height: 40vw;
+    width: 80vw;
+    margin: 30px auto;
+    background: url('/Apple.jpg') ;
+    background-size: contain;
+    position: relative;
+   
+  
+
+}
+.Header-Contents{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    max-width: 50%;
+    bottom: 10%;
+    gap: 1.5vw;
+    align-items: start;
+    animation: fade;
+    animation-delay: 0s;
+    animation-duration: 3s;
+   
+
+}
+.Header-Contents h2 {
+  color: rgb(237, 239, 239);
+  font-weight: 500;
+  font-size: max(5vw,30px);
+ font-family: 'Poppins', sans-serif;
+}
+
+.Header-Contents button{
+    border-radius: 50px;
+    font-weight: 500;
+    padding: 1vw 2vw;
+    font-size: max(1vw,15px);
+    border: none;
+
+
+}
+
+@media (max-width:545px) {
+    .Header-Contents h2{
+    font-weight: 500;
+    font-size: max(5vw,20px);
+    }
+}
+

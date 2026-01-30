@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body{
+  min-height: 100vh;
+}
+.app{
+  width: 80%;
+  margin: auto;
+}
+@keyframes fade{
+  0%{
+    opacity: 0;
+  }
+  100%{
+    opacity: 1;
+  }
+}
+
+@keyframes moves{
+  0%{
+    left: -1000px;
+  }
+  10%{
+    left: -900px;
+  }
+   20%{
+    left: -800px;
+  }
+   30%{
+    left: -700px;
+  }
+   40%{
+    left: -600px;
+  }
+   50%{
+    left: -500px;
+  }
+   60%{
+    left: -400px;
+  }
+   70%{
+    left: -300px;
+  }
+   80%{
+    left: -200px;
+  }
+   90%{
+    left: -100px;
+  }
+  
+  100%{
+    right: 0px;
+  }
+}
+
+
+

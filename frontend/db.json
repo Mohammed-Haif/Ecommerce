@@ -1,0 +1,496 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "name": "SAMSUNG A35",
+      "image": "/A35.jpg",
+      "price": 17999,
+      "category": "SAMSUNG",
+      "spec": "Samsung Galaxy A35 5G (Awesome Lilac, 8GB RAM, 128GB Storage) | Premium Glass Back | 50 MP Main Camera (OIS) | Nightography | IP67 | Corning Gorilla Glass Victus+ | sAMOLED with Vision Booster"
+    },
+    {
+      "id": "3",
+      "name": "iQOO neo 10",
+      "image": "/iqoo neo 10.jpg",
+      "price": 35999,
+      "category": "iQOO",
+      "spec": "iQOO Neo 10 (Inferno Red, 12GB RAM, 256GB Storage) | Snapdragon 8s Gen 4 Processor & SuperComputing Chip Q1 | 7000 mAh Battery | Segment’s Highest 144 FPS Gaming Smartphone"
+    },
+    {
+      "id": "4",
+      "name": "iQOO Z10 x",
+      "image": "/iqoo z10x.jpg",
+      "price": 14999,
+      "category": "iQOO",
+      "spec": "iQOO Z10x 5G (Ultramarine, 6GB RAM, 128GB Storage) | 6500 mAh Large Capacity Battery | Dimensity 7300 Processor | Military-Grade Durability"
+    },
+    {
+      "id": "5",
+      "name": "SAMSUNG M17",
+      "image": "/m17.jpg",
+      "price": 14999,
+      "category": "SAMSUNG",
+      "spec": "Samsung Galaxy M17 5G (Moonlight Silver, 6GB RAM, 128GB Storage)| 50MP OIS Triple Camera| Gorilla Glass Victus| IP54 Rating| 6 Gen of OS Upgrades| AI| Circle to Search| Gemini Live| Without Charger"
+    },
+    {
+      "id": "6",
+      "name": "SAMSUNG M35",
+      "image": "/m35.jpg",
+      "price": 17999,
+      "category": "SAMSUNG",
+      "spec": "Samsung Galaxy M35 5G (DayBreak Blue,8GB RAM,128GB Storage)| Corning Gorilla Glass Victus+| AnTuTu Score 595K+| Vapour Cooling Chamber| 6000mAh Battery| 120Hz Super AMOLED Display| AI| Without Charger"
+    },
+    {
+      "id": "7",
+      "name": "OnePlus Nord 5",
+      "image": "/nord 5.jpg",
+      "price": 31999,
+      "category": "OnePlus",
+      "spec": "OnePlus Nord 5 | Snapdragon 8s Gen 3 | Stable 144FPS Gaming | Dual 50MP Flagship Camera | Powered by OnePlus AI | 8GB + 256GB | Marble Sands"
+    },
+    {
+      "id": "8",
+      "name": "OnePlus Nord CE 5",
+      "image": "/nord ce5.jpg",
+      "price": 26999,
+      "category": "OnePlus",
+      "spec": "OnePlus Nord CE5 | Massive 7100mAh Battery | MediaTek Dimensity 8350 Apex | Powered by OnePlus AI | 8GB + 256GB | Black Infinity"
+    },
+    {
+      "id": "9",
+      "name": "OnePlus 13 R",
+      "image": "/one plus 13 r.jpg",
+      "price": 38999,
+      "category": "OnePlus",
+      "spec": "OnePlus 13R | Smarter with OnePlus AI | Lifetime Display Warranty (12GB RAM, 256GB Storage Nebula Noir)"
+    },
+    {
+      "id": "10",
+      "name": "OnePlus 13 S",
+      "image": "/one plus 13s.jpg",
+      "price": 56999,
+      "category": "OnePlus",
+      "spec": "OnePlus 13s | Snapdragon 8 Elite | Best Battery Life Ever on a Compact Phone | Studio-Grade Detail with Triple AF Cameras | Lifetime Display Warranty | 12GB+512GB | Green Silk"
+    },
+    {
+      "id": "11",
+      "name": "OPPO F31 Pro",
+      "image": "/oppo F31 pro.png",
+      "price": 26999,
+      "category": "OPPO",
+      "spec": "Oppo F31 Pro 5G (Space Grey, 8GB RAM, 256GB Storage) | Indias Biggest Ever 7300 mAh Battery | Snapdragon 7s Gen 3 Processor | Brightest Quad Curved AMOLED Display in The Segment"
+    },
+    {
+      "id": "12",
+      "name": "OPPO F31",
+      "image": "/oppo F31.png",
+      "price": 25999,
+      "category": "OPPO",
+      "spec": "Oppo F31 5G (Cloud Green, 8GB RAM, 256GB Storage)| Qualcomm®️ Snapdragon™️ 7 Gen 3 - Best in The Segment | 50 MP Camera with OIS"
+    },
+    {
+      "id": "13",
+      "name": "OPPO Find N2 Flip",
+      "image": "/oppo Find N2 Flip.png",
+      "price": 44999,
+      "category": "OPPO",
+      "spec": "OPPO Find N2 Flip (Astral Black, 256 GB)(8 GB RAM)|17.27 cm (6.8 inch) Full HD+ Display |50MP + 8MP | 32MP Front Camera |Mediatek Dimensity 9000+ Processor"
+    },
+    {
+      "id": "15",
+      "name": "Redmi 13",
+      "image": "/xiomi 15.jpg",
+      "price": 14499,
+      "category": "Xiaomi",
+      "spec": "Redmi 13 5G Prime Edition, Orchid Pink, 8GB+128GB | India Debut SD 4 Gen 2 AE | 108MP Pro Grade Camera | 6.79in Largest Display in Segment"
+    },
+    {
+      "id": "16",
+      "name": "Redmi Note 14 Pro",
+      "image": "/redmi note 14 pro.jpg",
+      "price": 23999,
+      "category": "Xiaomi",
+      "spec": "Redmi Note 14 Pro 5G Phantom Purple 8GB RAM 256GB Storage|50 MP Sony Camera Setup|Corning Gorilla Glass Victus 2 | 1.5K 3D Curved AMOLED | Mediatek Dimensity 7300- Ultra"
+    },
+    {
+      "id": "17",
+      "name": "OPPO Reno 12 Pro",
+      "image": "/reno 12 pro.png",
+      "price": 36999,
+      "category": "OPPO",
+      "spec": "Oppo Reno 12 5G (Matte Brown, 256 GB) (8 GB RAM) with No Cost EMI/Additional Exchange Offers"
+    },
+    {
+      "id": "19",
+      "name": "OPPO Reno 14",
+      "image": "/Reno14.png",
+      "price": 37999,
+      "category": "OPPO",
+      "spec": "OPPO Reno14 5G (Pearl White, 8GB RAM, 256GB Storage) with No Cost EMI/Additional Exchange Offers"
+    },
+    {
+      "id": "20",
+      "name": "SAMSUNG S23",
+      "image": "/s23.jpg",
+      "price": 49999,
+      "category": "SAMSUNG",
+      "spec": "Samsung Galaxy S25 5G Smartphone with Galaxy AI (Silver Shadow, 12GB RAM, 256GB Storage), Snapdragon 8 Elite, 50 MP Camera with ProVisual Engine and 4000mAh Battery"
+    },
+    {
+      "id": "21",
+      "name": "SAMSUNG S25FE",
+      "image": "/s25fe.jpg",
+      "price": 65999,
+      "category": "SAMSUNG",
+      "spec": "Samsung Galaxy S25 FE 5G Smartphone with Galaxy AI (JetBlack, 8GB RAM, 512GB Storage), 12MP Front Camera, ProVisual Engine, Long Battery Life"
+    },
+    {
+      "id": "22",
+      "name": "SAMSUNG S25 Ultra",
+      "image": "/s25ultra.jpg",
+      "price": 165999,
+      "category": "SAMSUNG",
+      "spec": "Samsung Galaxy S25 Ultra 5G Smartphone with Galaxy AI (Titanium Black, 12GB RAM, 256GB Storage), Titanium Frame, Snapdragon 8 Elite, 200 MP Camera with ProVisual Engine and 5000mAh Battery"
+    },
+    {
+      "id": "24",
+      "name": "VIVO V27",
+      "image": "/V27.png",
+      "price": 29999,
+      "category": "VIVO",
+      "spec": "VIVO V29 Pro 5G - 8GB RAM, 256GB Storage, 4600mAh Battery - Amoled Display, Dual Camera - 1-Year Warranty - No Charger/Data Cable (Black)"
+    },
+    {
+      "id": "25",
+      "name": "VIVO V30",
+      "image": "/V30.png",
+      "price": 29999,
+      "category": "VIVO",
+      "spec": "VIVO V30 5G Smartphone 8GB+128GB Gold, 6.7 inch Screen, 120Hz Curved Vision Display, 5200mAh Battery, 45W Ultra Charge, 92MP Cameras, Snapdragon®️ 7s Gen 2 5G Chipset, IP65"
+    },
+    {
+      "id": "26",
+      "name": "VIVO X200",
+      "image": "/X200 pro.jpg",
+      "price": 65999,
+      "category": "VIVO",
+      "spec": "VIVO X200  5G (16GB RAM | 512GB Storage | Cosmos Black | 6.78 inch AMOLED Display | 50+50+200MP Camera | No Charger Data Cable | 1 Year Warranty"
+    },
+    {
+      "id": "27",
+      "name": "VIVO X200 FE",
+      "image": "/X200Fe.png",
+      "price": 54999,
+      "category": "VIVO",
+      "spec": "VIVO X200 FE 5G (Amber Yellow, 16GB RAM, 512GB Storage) with No Cost EMI/Additional Exchange Offers"
+    },
+    {
+      "id": "28",
+      "name": "VIVO Y400",
+      "image": "/x400.jpg",
+      "price": 21999,
+      "category": "VIVO",
+      "spec": "Vivo Y400 5G (Olive Green, 8GB RAM, 128GB Storage) with No Cost EMI/Additional Exchange Offers"
+    },
+    {
+      "id": "29",
+      "name": "Xioami 14 CIVI",
+      "image": "/xioami 14 civi.jpg",
+      "price": 42999,
+      "category": "Xiaomi",
+      "spec": "XIAOMI 14 Civi Matcha Green (8GB RAM 256GB Storage) | 50 MP Leica Triple Camera| SD 8s Gen 3 | 1.5K Quad Curved AMOLED HyperOS"
+    },
+    {
+      "id": "31",
+      "name": "VIVO Y31",
+      "image": "/y31.jpg",
+      "price": 16499,
+      "category": "VIVO",
+      "spec": "vivo Y31 5G (Rose Red, 6GB RAM, 128GB Storage) with No Cost EMI/Additional Exchange Offers"
+    },
+    {
+      "id": "32",
+      "name": "Apple 16 Pro Max",
+      "image": "/16 pro max.jpg",
+      "price": 134900,
+      "category": "Apple",
+      "spec": "iPhone 17 Pro Max 256 GB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Deep Blue"
+    },
+    {
+      "id": "33",
+      "name": "Apple 16",
+      "image": "/16.jpg",
+      "price": 69900,
+      "category": "Apple",
+      "spec": "iPhone 16 128 GB: 5G Mobile Phone with Camera Control, A18 Chip and a Big Boost in Battery Life. Works with AirPods; White"
+    },
+    {
+      "id": "34",
+      "name": "Apple 17",
+      "image": "/17.jpg",
+      "price": 83900,
+      "category": "Apple",
+      "spec": "iPhone 17 128 GB: 5G Mobile Phone with Camera Control, A19 Chip and a Big Boost in Battery Life. Works with AirPods; Teal"
+    },
+    {
+      "id": "35",
+      "name": "Apple 17 pro",
+      "image": "/17pro.jpg",
+      "price": 149900,
+      "category": "Apple",
+      "spec": "iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Deep Blue"
+    },
+    {
+      "id": "36",
+      "name": "Apple 17 Air",
+      "image": "/17 air.jpg",
+      "price": 119900,
+      "category": "Apple",
+      "spec": "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"
+    },
+    {
+      "id": "1",
+      "name": "OPPO A3 PRO",
+      "image": "/A3 pro.png",
+      "price": 17999,
+      "category": "OPPO",
+      "spec": "OPPO A5 Pro 5G (Mocha Brown, 8GB RAM, 128GB Storage)|6.67” HD+ 120Hz Refresh Rate Screen | 45W SUPERVOOC"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Apple",
+      "image": "/iPhone.jpg",
+      "id": "a92a"
+    },
+    {
+      "name": "OPPO",
+      "image": "/oppo.jpg",
+      "id": "12e5"
+    },
+    {
+      "name": "OnePlus",
+      "image": "/plus.jpg",
+      "id": "2434"
+    },
+    {
+      "name": "iQOO",
+      "image": "/iQOO.jpg",
+      "id": "effe"
+    },
+    {
+      "name": "Xiaomi",
+      "image": "/xiaomi.jpg",
+      "id": "3ddd"
+    },
+    {
+      "name": "SAMSUNG",
+      "image": "/samsung.jpg",
+      "id": "98d6"
+    },
+    {
+      "name": "VIVO",
+      "image": "/Vivo.jpg",
+      "id": "f646"
+    }
+  ],
+  "users": [
+    {
+      "id": "admin1",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "admin123",
+      "cart": [],
+      "orders": [],
+      "role": "admin"
+    },
+    {
+      "id": "u1",
+      "name": "User 1",
+      "email": "test@gmail.com",
+      "password": "12345",
+      "cart": [],
+      "orders": [],
+      "role": "user",
+      "blocked": true
+    },
+    {
+      "id": "79b5",
+      "name": "haif",
+      "email": "mhdhaifakl@gmail.com",
+      "password": "12345",
+      "cart": [],
+      "orders": [
+        {
+          "id": 1762931991130,
+          "userId": "79b5",
+          "date": "12/11/2025, 12:49:51 pm",
+          "items": [
+            {
+              "id": 4,
+              "name": "iQOO Z10 x",
+              "image": "/iqoo z10x.jpg",
+              "price": 14999,
+              "category": "iQOO",
+              "spec": "iQOO Z10x 5G (Ultramarine, 6GB RAM, 128GB Storage) | 6500 mAh Large Capacity Battery | Dimensity 7300 Processor | Military-Grade Durability",
+              "qty": 1
+            }
+          ],
+          "total": 14999,
+          "status": "Delivered"
+        },
+        {
+          "id": 1762932048961,
+          "userId": "79b5",
+          "date": "12/11/2025, 12:50:48 pm",
+          "items": [
+            {
+              "id": 3,
+              "name": "iQOO neo 10",
+              "image": "/iqoo neo 10.jpg",
+              "price": 35999,
+              "category": "iQOO",
+              "spec": "iQOO Neo 10 (Inferno Red, 12GB RAM, 256GB Storage) | Snapdragon 8s Gen 4 Processor & SuperComputing Chip Q1 | 7000 mAh Battery | Segment’s Highest 144 FPS Gaming Smartphone",
+              "qty": 1
+            }
+          ],
+          "total": 35999,
+          "status": "Delivered"
+        },
+        {
+          "status": "Delivered",
+          "id": 1763201818087,
+          "userId": "79b5",
+          "date": "15/11/2025, 3:46:58 pm",
+          "items": [
+            {
+              "id": "11",
+              "name": "OPPO F31 Pro",
+              "image": "/oppo F31 pro.png",
+              "price": 26999,
+              "category": "OPPO",
+              "spec": "Oppo F31 Pro 5G (Space Grey, 8GB RAM, 256GB Storage) | Indias Biggest Ever 7300 mAh Battery | Snapdragon 7s Gen 3 Processor | Brightest Quad Curved AMOLED Display in The Segment",
+              "qty": 1
+            },
+            {
+              "id": "13",
+              "name": "OPPO Find N2 Flip",
+              "image": "/oppo Find N2 Flip.png",
+              "price": 44999,
+              "category": "OPPO",
+              "spec": "OPPO Find N2 Flip (Astral Black, 256 GB)(8 GB RAM)|17.27 cm (6.8 inch) Full HD+ Display |50MP + 8MP | 32MP Front Camera |Mediatek Dimensity 9000+ Processor",
+              "qty": 1
+            }
+          ],
+          "total": 71998
+        },
+        {
+          "id": 1769147291830,
+          "userId": "79b5",
+          "date": "23/1/2026, 11:18:11 am",
+          "items": [
+            {
+              "id": "34",
+              "name": "Apple 17",
+              "image": "/17.jpg",
+              "price": 83900,
+              "category": "Apple",
+              "spec": "iPhone 17 128 GB: 5G Mobile Phone with Camera Control, A19 Chip and a Big Boost in Battery Life. Works with AirPods; Teal",
+              "qty": 1
+            }
+          ],
+          "total": 83900,
+          "status": "Delivered"
+        }
+      ],
+      "role": "user",
+      "blocked": false
+    },
+    {
+      "id": "1763056270363",
+      "name": "mohammed",
+      "email": "mohammed@gmail.com",
+      "password": "12345",
+      "cart": [],
+      "orders": [],
+      "role": "user"
+    },
+    {
+      "id": "1763197766562",
+      "name": "usman",
+      "email": "usman@gmail.com",
+      "password": "12345",
+      "cart": [],
+      "orders": [
+        {
+          "id": 1763197803554,
+          "userId": "1763197766562",
+          "date": "15/11/2025, 2:40:03 pm",
+          "items": [
+            {
+              "id": "29",
+              "name": "Xioami 14 CIVI",
+              "image": "/xioami 14 civi.jpg",
+              "price": 42999,
+              "category": "Xiaomi",
+              "spec": "XIAOMI 14 Civi Matcha Green (8GB RAM 256GB Storage) | 50 MP Leica Triple Camera| SD 8s Gen 3 | 1.5K Quad Curved AMOLED HyperOS",
+              "qty": 2
+            }
+          ],
+          "total": 85998,
+          "status": "Delivered"
+        },
+        {
+          "id": 1763198994182,
+          "userId": "1763197766562",
+          "date": "15/11/2025, 2:59:54 pm",
+          "items": [
+            {
+              "id": "35",
+              "name": "Apple 17 pro",
+              "image": "/17pro.jpg",
+              "price": 149900,
+              "category": "Apple",
+              "spec": "iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Deep Blue",
+              "qty": 1
+            }
+          ],
+          "total": 149900,
+          "status": "Delivered"
+        }
+      ],
+      "role": "user",
+      "blocked": false
+    },
+    {
+      "id": "1763397908328",
+      "name": "malik",
+      "email": "malik@gmail.com",
+      "password": "12345",
+      "cart": [
+        {
+          "id": "22",
+          "name": "SAMSUNG S25 Ultra",
+          "image": "/s25ultra.jpg",
+          "price": 165999,
+          "category": "SAMSUNG",
+          "spec": "Samsung Galaxy S25 Ultra 5G Smartphone with Galaxy AI (Titanium Black, 12GB RAM, 256GB Storage), Titanium Frame, Snapdragon 8 Elite, 200 MP Camera with ProVisual Engine and 5000mAh Battery",
+          "qty": 1
+        }
+      ],
+      "orders": [],
+      "role": "user",
+      "blocked": false
+    },
+    {
+      "id": "1769772927947",
+      "name": "Shifin",
+      "email": "shifin@gmail.com",
+      "password": "12345",
+      "cart": [],
+      "orders": [],
+      "role": "user",
+      "blocked": false
+    }
+  ]
+}
